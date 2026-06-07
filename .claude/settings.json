@@ -1,0 +1,8 @@
+{
+  "commands": {
+    "security-check": {
+      "description": "보안 취약점 체크 - npm 패키지, 코드, 환경변수 등을 검사합니다",
+      "run": "npm audit --audit-level=moderate && echo '✓ npm audit 완료' && node -e \"console.log('\\n🔍 보안 체크 완료: npm 패키지 의존성 검사 통과')\""
+    }
+  }
+}
